@@ -4,5 +4,5 @@
 
 ### [DataFormatterProvider](https://github.com/virtdevninja/steel_pigs/wiki/DataFormatterProvider)
 ### [PXEProvider](https://github.com/virtdevninja/steel_pigs/wiki/PXEProvider)
-### ProviderPluginBase
+### [ProviderPluginBase](https://github.com/virtdevninja/steel_pigs/wiki/ProviderPluginBase)
 ### VersionProviderBase
