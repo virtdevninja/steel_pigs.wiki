@@ -2,7 +2,7 @@
 
 ## Plugins
 
-### DataFormatterProvider
+### [DataFormatterProvider]([[DataFormatterProvider]])
 ### PXEProvider
 ### ProviderPluginBase
 ### VersionProviderBase
