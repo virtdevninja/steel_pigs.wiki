@@ -3,6 +3,6 @@
 ## Plugins
 
 ### [DataFormatterProvider](https://github.com/virtdevninja/steel_pigs/wiki/DataFormatterProvider)
-### PXEProvider
+### [PXEProvider](https://github.com/virtdevninja/steel_pigs/wiki/PXEProvider)
 ### ProviderPluginBase
 ### VersionProviderBase
